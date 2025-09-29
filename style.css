@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+h1{
+    color: blue;
+    background-color: yellow;
+    text-align: center;
+    font-family: "Roboto Mono", Arial;
+    border: 2px black solid;
+    border-radius: 20px;
+}
+.html{
+    border: 2px rebeccapurple solid;
+    border-radius: 20px;
+    background-color: wheat;
+}
+.css{
+    border: 2px rebeccapurple solid;
+        border-radius: 20px;
+    background-color: wheat;
+}
+.javascript{
+    border: 2px rebeccapurple solid;
+        border-radius: 20px;
+    background-color: wheat;
+}
+h2{
+    text-align: center;
+}
+body{
+    background-image: url("./img/showcase.jpg");
+}
+.bildutvweckling{
+    margin-left: 300px;
+}
